@@ -1,0 +1,15 @@
+table{
+    margin: 0 auto;
+    text-align: center;
+    width: 70%;
+    background-color: #f4f4f9;
+}
+.colorTitle{
+    color: #1e90ff;
+}
+body{
+    text-align: center;
+}
+p{
+    line-height: 9px;
+}

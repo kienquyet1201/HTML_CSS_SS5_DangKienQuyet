@@ -1,0 +1,24 @@
+body{
+    background-color: #f4f4f9;
+}
+h2{
+    color: #1e90ff;
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.first{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.a{
+    line-height: 25px;
+    margin-top: 0px;
+    font-weight:normal ;
+}
+.second{
+    margin-top: 0px;
+}
+p{
+    font-size: 12px;
+}

@@ -1,0 +1,20 @@
+table{
+    background-color: #f4f4f9;
+    line-height: 25px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+h2{
+    color: #1e90ff;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-align: center;
+}
+.title{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    text-align: center;
+}
+.footer{
+    letter-spacing: 1px;
+}
